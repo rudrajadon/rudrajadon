@@ -1,58 +1,19 @@
-# Hi, I'm Rudra Pratap Singh Jadon 👋
+### Hi, I'm Rudra 👋
 
-### 🎓 4th Year Undergraduate at IIT Indore
+AI engineer and B.Tech student at **IIT Indore**. I turn models into products people use.
 
-I am a 4th-year student at **IIT Indore** with a deep passion for contributing to **open-source projects**. I am increasingly focused on **Machine Learning and Artificial Intelligence**, exploring how intelligent algorithms can be integrated into scalable web architectures. I believe that the future of technology lies at the intersection of robust engineering and data-driven innovation, and I'm constantly looking for ways to build impactful solutions for the global developer community.
+**🚀 Projects**
 
----
+- **[Groundwater Forecasting](https://rudrajadon.in/mpgroundwater)**: 12-month groundwater forecasts across 1,200+ wells in Madhya Pradesh with a PGNN-LSTM. [code](https://github.com/rudrajadon/Groundwater-Madhya-Pradesh)
+- **[InterviewIQ](https://rudrajadon.in/interviewiq)**: resume + job description in, match score, skill gaps and a prep plan out. [code](https://github.com/rudrajadon/InterviewIQ)
+- **[IPL with Friends](https://iplwithfriends.in)**: real-time multiplayer IPL auction with 10,000+ users. [code](https://github.com/rudrajadon/IPL-with-friends)
 
-### 🚀 Tech Stack & Skills
+**🛠️ Stack**
 
-**Languages** <p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cpp,c,python,js,ts" height="50" />
-  </a>
-</p>
+<img src="https://skillicons.dev/icons?i=python,cpp,ts,pytorch,fastapi,nodejs,react,nextjs,postgres,mongodb,docker&theme=light" height="40" alt="Python, C++, TypeScript, PyTorch, FastAPI, Node, React, Next.js, PostgreSQL, MongoDB, Docker">
 
-**Web Development & Databases** <p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=react,nodejs,express,graphql,mongodb,postgres" height="50" />
-  </a>
-</p>
-
-**DevOps & Tools** <p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=docker,gcp,vitest,git,github" height="50" />
-  </a>
-</p>
-
-**Machine Learning & Data Science** <p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn" height="50" />
-  </a>
-</p>
-
----
-
-### 🏆 Coding & Professional Profiles
-
-<p align="left">
-<a href="https://leetcode.com/u/rudrajadon18/" target="_blank">
-  <img src="https://img.shields.io/badge/-LeetCode-FFA116?style=for-the-badge&logo=LeetCode&logoColor=black" />
-</a>
-<a href="https://codeforces.com/profile/rudrajadon/" target="_blank">
-  <img src="https://img.shields.io/badge/-Codeforces-445f9d?style=for-the-badge&logo=Codeforces&logoColor=white" />
-</a>
-<a href="https://www.linkedin.com/in/rudrajadon18/" target="_blank">
-  <img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://www.instagram.com/rudrajadon18/" target="_blank">
-  <img src="https://img.shields.io/badge/-Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-</a>
-</p>
-
----
-
-<p align="center">
-  <i>Lets build something great together!</i>
-</p>
+<a href="https://rudrajadon.in"><img src="https://img.shields.io/badge/rudrajadon.in-b6f24c?style=flat-square&labelColor=121b0e" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/rudrajadon18/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://codeforces.com/profile/rudrajadon"><img src="https://img.shields.io/badge/Codeforces-445f9d?style=flat-square&logo=codeforces&logoColor=white" alt="Codeforces"></a>
+<a href="https://leetcode.com/u/rudrajadon18/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode"></a>
+<a href="mailto:rudrajadon18@gmail.com"><img src="https://img.shields.io/badge/Email-121b0e?style=flat-square&logo=gmail&logoColor=b6f24c" alt="Email"></a>
